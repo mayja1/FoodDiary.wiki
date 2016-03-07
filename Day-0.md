@@ -1,4 +1,4 @@
-**Day 0**  
+#Day 0  
 3/6/2016  
 Weight: 168 lbs  
   
